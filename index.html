@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>理论起源 · Theory Origin</title>
+  <meta name="description" content="极简知识库：按学科浏览科学理论及其提出者，探索谁、何时、提出了什么理论。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-title">理论起源</span>
+        <span class="logo-sub">Theory Origin</span>
+      </div>
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+        <input type="search" id="search-input" placeholder="搜索理论或学者…" autocomplete="off">
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <div class="nav-inner" id="nav"></div>
+  </nav>
+
+  <main class="main" id="main"></main>
+
+  <div id="modal-root"></div>
+
+  <footer class="footer">
+    理论起源 · 探索科学思想的源头
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="data-extra.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
